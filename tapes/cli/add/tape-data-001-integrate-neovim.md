@@ -6,7 +6,7 @@ url: integrate-neovim.webm
 You can add Tree-sitter integration to Neovim with the following command:
 
 ```sh
-zana add --integrate neovim svelte
+nvpm add --integrate neovim svelte
 ```
 
 To automatically start Tree-sitter for files with installed parsers,

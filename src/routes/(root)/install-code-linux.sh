@@ -1,1 +1,1 @@
-curl -sSL https://getzana.net/install.sh | sh
+curl -sSL https://nvpm.dev/install.sh | sh
