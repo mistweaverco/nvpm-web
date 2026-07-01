@@ -2,10 +2,10 @@
 
 <#
 .SYNOPSIS
-    Zana Installation Script for Windows
+    NVPM Installation Script for Windows
 
 .DESCRIPTION
-    Automatically downloads and installs the latest version of Zana from GitHub releases.
+    Automatically downloads and installs the latest version of NVPM from GitHub releases.
     Detects the user's Windows architecture and installs to the appropriate location.
 
 .PARAMETER SystemWide
@@ -30,8 +30,8 @@ param(
 $ErrorActionPreference = "Stop"
 
 # GitHub repository details
-$Repo = "mistweaverco/zana-client"
-$BinaryName = "zana.exe"
+$Repo = "mistweaverco/nvpm-client"
+$BinaryName = "nvpm.exe"
 
 # Colors for output
 $Colors = @{
@@ -100,7 +100,7 @@ function Download-Binary {
         [string]$Architecture
     )
 
-    $downloadUrl = "https://github.com/$Repo/releases/download/$Version/zana-windows-$Architecture.exe"
+    $downloadUrl = "https://github.com/$Repo/releases/download/$Version/nvpm-windows-$Architecture.exe"
 
     Write-Status "Downloading $BinaryName $Version for windows-$Architecture..."
 
@@ -129,15 +129,15 @@ function Get-InstallLocation {
             Write-Error "System-wide installation requires Administrator privileges. Please run PowerShell as Administrator or remove the -SystemWide parameter."
             exit 1
         }
-        return "C:\Program Files\zana\$BinaryName"
+        return "C:\Program Files\nvpm\$BinaryName"
     } else {
         # Install to user's local directory
         $userBin = Join-Path $env:USERPROFILE "AppData\Local\Microsoft\WinGet\Packages"
-        $zanaDir = Join-Path $userBin "zana"
-        if (-not (Test-Path $zanaDir) {
-            New-Item -ItemType Directory -Path $zanaDir -Force | Out-Null
+        $nvpmDir = Join-Path $userBin "nvpm"
+        if (-not (Test-Path $nvpmDir)) {
+            New-Item -ItemType Directory -Path $nvpmDir -Force | Out-Null
         }
-        return Join-Path $zanaDir $BinaryName
+        return Join-Path $nvpmDir $BinaryName
     }
 }
 
@@ -288,7 +288,7 @@ function Main {
 if ($env:OS -ne "Windows_NT") {
     Write-Error "This script is designed for Windows systems only."
     Write-Error "For Unix-like systems (Linux/macOS), please use the bash installation script:"
-    Write-Error "curl -sSL https://getzana.net/install.sh | sh"
+    Write-Error "curl -sSL https://nvpm.dev/install.sh | sh"
     exit 1
 }
 

@@ -6,11 +6,11 @@ url: installed-outdated.webm
 You can list outdated packages you've installed via:
 
 ```bash
-zana list --only-outdated
+nvpm list --only-outdated
 ```
 
 or the shorter alias:
 
 ```bash
-zana ls --only-outdated
+nvpm ls --only-outdated
 ```

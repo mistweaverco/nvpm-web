@@ -6,11 +6,11 @@ url: installed.webm
 You can list installed packages via:
 
 ```bash
-zana list
+nvpm list
 ```
 
 or the shorter alias:
 
 ```bash
-zana ls
+nvpm ls
 ```

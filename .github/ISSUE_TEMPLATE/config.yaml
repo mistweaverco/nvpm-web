@@ -4,9 +4,6 @@ contact_links:
   - name: Discord server
     about: Join our Discord server for support and discussion.
     url: https://mistweaverco.com/discord
-  - name: Roadmap
-    about: View the project roadmap and upcoming features.
-    url: https://mistweaverco.com/roadmap?filter=vhs-era.com
   - name: Website
-    about: Visit the official VHS Era website.
-    url: https://vhs-era.com
+    about: Visit the NVPM website.
+    url: https://nvpm.dev

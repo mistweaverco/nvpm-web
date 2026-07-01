@@ -18,8 +18,8 @@ convert_gif_to_webm() {
 base_asset_dir="static/assets"
 
 for tape in $TAPES; do
-	ZANA_HOME="$(mktemp -d)"
-	export ZANA_HOME
+	NVPM_HOME="$(mktemp -d)"
+	export NVPM_HOME
 	base_name_with_ext=$(basename "$tape")
 	dir_name=$(dirname "$tape")
 	mkdir -p "$base_asset_dir/$dir_name"

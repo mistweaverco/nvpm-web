@@ -10,8 +10,8 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 # GitHub repository details
-REPO="mistweaverco/zana-client"
-BINARY_NAME="zana"
+REPO="mistweaverco/nvpm-client"
+BINARY_NAME="nvpm"
 
 # Function to print colored output
 print_status() {
@@ -89,7 +89,7 @@ get_latest_version() {
 download_binary() {
     local version="$1"
     local platform="$2"
-    local download_url="https://github.com/${REPO}/releases/download/${version}/zana-${platform}"
+    local download_url="https://github.com/${REPO}/releases/download/${version}/nvpm-${platform}"
 
     if [[ "$platform" = *"windows"* ]]; then
         download_url="${download_url}.exe"
@@ -306,7 +306,7 @@ main() {
 if [[ "$(uname -s)" == *"MINGW"* ]] || [[ "$(uname -s)" == *"MSYS"* ]]; then
     print_error "This script is designed for Unix-like systems (Linux/macOS)"
     print_error "For Windows, please use the PowerShell installation script:"
-    print_error "iwr https://getzana.net/install.ps1 -useb | iex"
+    print_error "iwr https://nvpm.dev/install.ps1 -useb | iex"
     print_error "Or download and run: .\install.ps1"
     exit 1
 fi
