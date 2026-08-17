@@ -4,19 +4,19 @@
 
 <HeadComponent
 	data={{
-		title: 'NVPM for Neovim',
+		title: 'nvpm for Neovim',
 		description:
-			'Use NVPM packages in Neovim with nvpm.nvim or by sourcing nvpm env in your shell.'
+			'Use nvpm packages in Neovim with nvpm.nvim or by sourcing nvpm env in your shell.'
 	}}
 />
 
 <div class="hero bg-base-200 min-h-screen">
 	<div class="hero-content text-center">
 		<div class="max-w-2xl">
-			<h1 class="text-5xl font-bold">NVPM for Neovim</h1>
+			<h1 class="text-5xl font-bold">nvpm for Neovim</h1>
 			<p class="py-6">
-				NVPM installs Tree-sitter parsers, LSP servers, DAP servers, linters, formatters, and
-				more. Use them in Neovim by adding NVPM's <code>bin</code> directory to your
+				nvpm installs Tree-sitter parsers, LSP servers, DAP servers, linters, formatters, and
+				more. Use them in Neovim by adding nvpm's <code>bin</code> directory to your
 				<code>PATH</code>.
 			</p>
 		</div>

@@ -116,9 +116,9 @@
 
 <HeadComponent
 	data={{
-		title: 'NVPM - Editor-agnostic package manager for Tree-sitter parsers, LSP servers, DAP servers, linters and formatters and more.',
+		title: 'nvpm - Editor-agnostic package manager for Tree-sitter parsers, LSP servers, DAP servers, linters and formatters and more.',
 		description:
-			'NVPM aims to be an editor-agnostic package manager for Tree-sitter parsers, LSP servers, DAP servers, linters and formatters and more.'
+			'nvpm aims to be an editor-agnostic package manager for Tree-sitter parsers, LSP servers, DAP servers, linters and formatters and more.'
 	}}
 />
 
@@ -136,7 +136,7 @@
 	<div class="hero-content text-center z-10">
 		<div class="max-w-md z-10">
 			<img src="/logo.svg" alt="nvpm logo" class="m-5 mx-auto w-64 z-10" />
-			<h1 class="text-5xl font-bold z-10 text-secondary">NVPM</h1>
+			<h1 class="text-5xl font-bold z-10 text-secondary">nvpm</h1>
 			<div class="z-10 flex justify-center">
 				<ul class="z-10 flex flex-col md:flex-row gap-4 mt-6">
 					<li class="my-4">
@@ -157,7 +157,7 @@
 				</ul>
 			</div>
 			<p class="z-10 bg-base-200 mt-6 text-lg text-secondary text-center border rounded-lg border-secondary p-4">
-				NVPM 🌈 aims to be an editor-agnostic 🫶 package manager 📦 for Tree-sitter parsers, LSP servers, DAP servers, linters and formatters and more.
+				nvpm 🌈 aims to be an editor-agnostic 🫶 package manager 📦 for Tree-sitter parsers, LSP servers, DAP servers, linters and formatters and more.
 			</p>
 		</div>
 	</div>

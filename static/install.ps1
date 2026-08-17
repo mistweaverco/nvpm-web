@@ -2,10 +2,10 @@
 
 <#
 .SYNOPSIS
-    NVPM Installation Script for Windows
+    nvpm Installation Script for Windows
 
 .DESCRIPTION
-    Automatically downloads and installs the latest version of NVPM from GitHub releases.
+    Automatically downloads and installs the latest version of nvpm from GitHub releases.
     Detects the user's Windows architecture and installs to the appropriate location.
 
 .PARAMETER SystemWide
