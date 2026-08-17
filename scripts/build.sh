@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-GIT_RAW_BASE_URL='https://raw.githubusercontent.com/mistweaverco'
+GIT_RAW_BASE_URL='https://raw.githubusercontent.com/dont-be-evil-company'
 NVPM_CLIENT_GIT_RAW_BASE_URL="${GIT_RAW_BASE_URL}/nvpm-client/refs/heads/main"
 
 # Download the latest client config schema from the GitHub repository

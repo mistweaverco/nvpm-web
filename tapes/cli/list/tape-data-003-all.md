@@ -18,7 +18,7 @@ nvpm ls -A
 You can optionally filter the list:
 
 ```bash
-nvpm list --all mistweaverco
+nvpm list --all dont-be-evil-company
 ```
 
 or filter even more:

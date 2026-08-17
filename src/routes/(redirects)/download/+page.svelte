@@ -1,7 +1,7 @@
 <script>
 	import { onMount } from 'svelte';
 	import { redirectTo } from './../redirectTo';
-	let url = 'https://github.com/mistweaverco/nvpm-client/releases/latest';
+	let url = 'https://github.com/dont-be-evil-company/nvpm-client/releases/latest';
 	onMount(() => {
 		url = redirectTo(url);
 	});

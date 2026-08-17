@@ -10,7 +10,7 @@ BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
 # GitHub repository details
-REPO="mistweaverco/nvpm-client"
+REPO="dont-be-evil-company/nvpm-client"
 BINARY_NAME="nvpm"
 
 # Function to print colored output

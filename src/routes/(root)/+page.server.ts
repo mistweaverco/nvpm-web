@@ -1,11 +1,17 @@
-import { getMdsvexShikiHighlighter, type MdsvexHighlighter } from "@mistweaverco/mdsvex-shiki";
+import {
+	getMdsvexShikiHighlighter,
+	type MdsvexHighlighter,
+} from "@dont-be-evil-company/mdsvex-shiki";
 import { InstallationMethod } from "$lib/enums";
 import { CategoryName, getCategoryData } from "$lib/screenshots";
 import installCodeLinux from "./install-code-linux.sh?raw";
 import installCodeMac from "./install-code-mac.sh?raw";
 import installCodeWindows from "./install-code-windows.ps1?raw";
 
-const getInstallCode = async (shiki: MdsvexHighlighter, method: InstallationMethod) => {
+const getInstallCode = async (
+	shiki: MdsvexHighlighter,
+	method: InstallationMethod,
+) => {
 	let codeSnippet = "";
 	let path = "";
 	let lang = "";
@@ -41,9 +47,18 @@ export const load = async () => {
 	return {
 		cliCategoryData: cliCategoryData,
 		installationCode: {
-			[InstallationMethod.Linux]: await getInstallCode(shiki, InstallationMethod.Linux),
-			[InstallationMethod.Mac]: await getInstallCode(shiki, InstallationMethod.Mac),
-			[InstallationMethod.Windows]: await getInstallCode(shiki, InstallationMethod.Windows),
+			[InstallationMethod.Linux]: await getInstallCode(
+				shiki,
+				InstallationMethod.Linux,
+			),
+			[InstallationMethod.Mac]: await getInstallCode(
+				shiki,
+				InstallationMethod.Mac,
+			),
+			[InstallationMethod.Windows]: await getInstallCode(
+				shiki,
+				InstallationMethod.Windows,
+			),
 		},
 	};
 };

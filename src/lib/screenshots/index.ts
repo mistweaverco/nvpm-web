@@ -25,15 +25,20 @@ interface TapeModule {
 	metadata: TapeMarkdownDataMetadata;
 }
 
-const ALL_TAPE_FILES = import.meta.glob<TapeModule>("/tapes/*/*/tape-data-*.md", {
-	eager: false,
-});
+const ALL_TAPE_FILES = import.meta.glob<TapeModule>(
+	"/tapes/*/*/tape-data-*.md",
+	{
+		eager: false,
+	},
+);
 
 /**
  * Fetch all screenshots markdown definition files
  * @returns A promise that resolves to an array of ScreenshotMarkdownData
  */
-export const getAllTapesByPathPrefix = async (pathPrefix: string): Promise<TapeMarkdownData[]> => {
+export const getAllTapesByPathPrefix = async (
+	pathPrefix: string,
+): Promise<TapeMarkdownData[]> => {
 	const iterableTapeFiles = Object.entries(ALL_TAPE_FILES);
 	const allTapes = await Promise.all(
 		iterableTapeFiles.map(async ([p, resolver]) => {
@@ -67,7 +72,9 @@ interface CategoryItemData {
 	tapes: TapeMarkdownData[];
 }
 
-export const getCategoryData = async (category: CategoryName): Promise<CategoryItemData[]> => {
+export const getCategoryData = async (
+	category: CategoryName,
+): Promise<CategoryItemData[]> => {
 	let allData;
 	let categoryType;
 	switch (category) {
@@ -84,7 +91,9 @@ export const getCategoryData = async (category: CategoryName): Promise<CategoryI
 		allData.map(async (p) => {
 			const file = fs.readFileSync(p, "utf8");
 			const d = YAML.parse(file);
-			d.tapes = await getAllTapesByPathPrefix(categoryType + "/" + d.name.toLowerCase());
+			d.tapes = await getAllTapesByPathPrefix(
+				categoryType + "/" + d.name.toLowerCase(),
+			);
 			return d;
 		}),
 	);

@@ -30,7 +30,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 # GitHub repository details
-$Repo = "mistweaverco/nvpm-client"
+$Repo = "dont-be-evil-company/nvpm-client"
 $BinaryName = "nvpm.exe"
 
 # Colors for output

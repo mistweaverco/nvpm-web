@@ -124,7 +124,7 @@
 
 <div class="z-50 fixed right-5 top-5 tooltip tooltip-left" data-tip="Open GitHub repository">
 	<a
-		href="https://github.com/mistweaverco/nvpm-client"
+		href="https://github.com/dont-be-evil-company/nvpm-client"
 		class="btn btn-circle btn-xl btn-ghost"
 		aria-label="Open GitHub repository"
 	>
@@ -146,7 +146,7 @@
 						<a href="#installation" onclick={handleSectionAnchorClick} class="btn btn-secondary btn-lg">Install</a>
 					</li>
 					<li class="my-4">
-						<a href="https://github.com/mistweaverco/nvpm-client#usage" class="btn btn-secondary btn-lg">Usage</a>
+						<a href="https://github.com/dont-be-evil-company/nvpm-client#usage" class="btn btn-secondary btn-lg">Usage</a>
 					</li>
 					<li class="my-4">
 						<a href="https://registry.nvpm.dev/" class="btn btn-secondary btn-lg">Registry</a>

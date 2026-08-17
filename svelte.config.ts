@@ -3,14 +3,14 @@ import tailwindcss from "@tailwindcss/vite";
 import type { Config } from "@sveltejs/kit";
 import adapter from "@sveltejs/adapter-static";
 import { mdsvex } from "mdsvex";
-import { getMdsvexShikiHighlighter } from "@mistweaverco/mdsvex-shiki";
+import { getMdsvexShikiHighlighter } from "@dont-be-evil-company/mdsvex-shiki";
 import type { PreprocessorGroup } from "svelte/compiler";
 
 const mdsvexConfig = mdsvex({
 	extension: ".md",
 	highlight: {
 		highlighter: await getMdsvexShikiHighlighter({
-			displayLanguage: true,
+			displayLang: true,
 			displayPath: true,
 		}),
 	},
